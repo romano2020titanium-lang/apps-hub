@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf4e8">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23dfa63f'/%3E%3Cpath d='M32 14v20M24 22h16M26 34h12l-6 12z' stroke='%232a1a00' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<title>البرامج — الأب شربل سمير</title>
+<style>
+:root{
+  --bg:#faf4e8; --surface:#fff; --surface-2:#f6eeda; --border:#e9dcc0;
+  --text:#2b2140; --muted:#6f6584; --brand:#dfa63f; --brand-ink:#2a1a00;
+  --navy:#16203a; --grad:linear-gradient(135deg,#f0c865,#e8a351);
+  --hero:linear-gradient(135deg,#fdf0d2 0%,#fbe5e9 52%,#e5eaf6 100%);
+  --shadow:0 6px 18px rgba(116,88,148,.10);
+  --font:"Segoe UI",Tahoma,"Noto Kufi Arabic","Geeza Pro",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#10142a; --surface:#171d3a; --surface-2:#1f2749; --border:#2e3a61;
+    --text:#f3eee0; --muted:#a1a9c9; --brand:#ecc56f; --brand-ink:#2a1a00;
+    --hero:linear-gradient(135deg,#1b2240 0%,#241d3c 52%,#1a2540 100%);
+    --shadow:0 6px 18px rgba(0,0,0,.35);
+  }
+  meta[name=theme-color]{content:"#10142a"}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text); font-family:var(--font);
+  font-size:17px; line-height:1.6; min-height:100vh;
+  padding:calc(18px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));
+}
+.wrap{max-width:520px;margin:0 auto}
+header{text-align:center;margin-bottom:22px}
+.logo{
+  width:64px;height:64px;border-radius:20px;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;margin:0 auto 12px;
+  box-shadow:0 8px 20px rgba(223,166,63,.35);font-size:30px
+}
+h1{font-size:26px;margin:0 0 4px;letter-spacing:-.2px}
+.sub{color:var(--muted);font-size:15px;margin:0}
+.list{display:flex;flex-direction:column;gap:12px;margin:0 0 26px}
+.card{
+  display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;
+  background:var(--surface);border:1px solid var(--border);border-radius:18px;
+  padding:14px 16px;box-shadow:var(--shadow);min-height:76px;
+  transition:transform .12s ease, box-shadow .12s ease
+}
+.card:active{transform:scale(.985);box-shadow:0 2px 8px rgba(116,88,148,.12)}
+.tile{
+  flex:0 0 auto;width:52px;height:52px;border-radius:15px;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;font-size:25px;
+  box-shadow:0 4px 10px rgba(223,166,63,.28)
+}
+.tile.navy{background:linear-gradient(135deg,#2b3a63,#16203a);box-shadow:0 4px 10px rgba(22,32,58,.3)}
+.txt{flex:1 1 auto;min-width:0}
+.name{font-weight:700;font-size:17.5px;display:block}
+.desc{color:var(--muted);font-size:14px;display:block;margin-top:1px}
+.chev{flex:0 0 auto;color:var(--brand);font-size:22px;font-weight:700;opacity:.85}
+h2{
+  font-size:14px;font-weight:700;color:var(--muted);margin:0 0 10px;
+  padding-inline-start:4px;letter-spacing:.2px
+}
+.dl{
+  display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+  background:var(--surface-2);border:1px dashed var(--border);border-radius:14px;
+  padding:11px 14px;margin-bottom:10px;min-height:60px
+}
+.dl:active{transform:scale(.99)}
+.dlico{
+  width:36px;height:36px;border-radius:11px;background:var(--surface);
+  border:1px solid var(--border);display:flex;align-items:center;
+  justify-content:center;font-size:17px;color:var(--brand)
+}
+.dlname{flex:1 1 auto;font-size:15.5px;font-weight:600}
+.dlmeta{font-size:12.5px;color:var(--muted);font-weight:500}
+footer{
+  margin-top:28px;padding-top:16px;border-top:1px solid var(--border);
+  text-align:center;color:var(--muted);font-size:13.5px
+}
+footer b{display:block;color:var(--text);font-size:15px;font-weight:700;margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">✦</div>
+    <h1>البرامج</h1>
+    <p class="sub">كل البرامج في مكان واحد</p>
+  </header>
+
+  <div class="list">
+    <a class="card" href="https://romano2020titanium-lang.github.io/priest-assistant/">
+      <span class="tile">✝️</span>
+      <span class="txt">
+        <span class="name">مساعد الكاهن الذكي</span>
+        <span class="desc">الخدمات والاجتماعات والافتقاد</span>
+      </span>
+      <span class="chev">‹</span>
+    </a>
+
+    <a class="card" href="https://romano2020titanium-lang.github.io/mind-catalog/">
+      <span class="tile">🧠</span>
+      <span class="txt">
+        <span class="name">كتالوج العقل</span>
+        <span class="desc">تطبيق التنمية الذاتية</span>
+      </span>
+      <span class="chev">‹</span>
+    </a>
+
+    <a class="card" href="https://romano2020titanium-lang.github.io/titanium/">
+      <span class="tile navy">🧾</span>
+      <span class="txt">
+        <span class="name">محاسب الكنيسة</span>
+        <span class="desc">تيتانيوم — الحسابات والتقارير</span>
+      </span>
+      <span class="chev">‹</span>
+    </a>
+
+    <a class="card" href="https://romano2020titanium-lang.github.io/activation3/">
+      <span class="tile navy">🔑</span>
+      <span class="txt">
+        <span class="name">صفحة إصدار أكواد التفعيل</span>
+        <span class="desc">إصدار أكواد التفعيل للبرامج</span>
+      </span>
+      <span class="chev">‹</span>
+    </a>
+  </div>
+
+  <h2>ملفات التثبيت</h2>
+
+  <a class="dl" href="https://romano2020titanium-lang.github.io/apps/8-smart-priest-1.0.apk">
+    <span class="dlico">⬇</span>
+    <span class="dlname">مساعد الكاهن</span>
+    <span class="dlmeta">APK</span>
+  </a>
+
+  <a class="dl" href="https://romano2020titanium-lang.github.io/apps/7-mind-catalog-1.0.apk">
+    <span class="dlico">⬇</span>
+    <span class="dlname">كتالوج العقل</span>
+    <span class="dlmeta">APK</span>
+  </a>
+
+  <footer>
+    <b>الأب شربل سمير</b>
+    كل البرامج من مكان واحد
+  </footer>
+</div>
+</body>
+</html>
